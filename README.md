@@ -1,4 +1,4 @@
-Simon Mejia Vasquez
-000582479
-Ingenieria Aeronautica
+Simon Mejia Vasquez  
+000582479  
+Ingenieria Aeronautica  
 
