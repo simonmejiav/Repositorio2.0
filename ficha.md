@@ -36,4 +36,4 @@ Un video recomendado:
 
 ## 🖼️ Imagen
 
-![Imagen de ejemplo](<<image.png>>)
+![Imagen de ejemplo](<<"C:\Users\USUARIO\Documents\z_prueba\Repositorio2.0\image.png">>)
