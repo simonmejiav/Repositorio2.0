@@ -36,4 +36,4 @@ Un video recomendado:
 
 ## 🖼️ Imagen
 
-![Imagen de ejemplo](<<![alt text](image.png)>>)
+![Imagen de ejemplo](<<image.png>>)
