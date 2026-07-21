@@ -36,4 +36,4 @@ Un video recomendado:
 
 ## 🖼️ Imagen
 
-![Imagen de ejemplo](<<"C:\Users\USUARIO\Documents\z_prueba\Repositorio2.0\image.png">>)
+![Imagen de ejemplo](<<https://media.vandal.net/m/82925/call-of-duty-warzone-20203102215835_1.jpg>>)
